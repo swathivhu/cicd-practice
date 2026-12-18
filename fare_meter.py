@@ -9,7 +9,7 @@ def day_fare(km):
 
 def is_night(hour):
     # night = 10 PM (22) to 5 AM
-    return hour >= 22 or hour <= 5
+    return hour >= 22 or hour < 5
 
 def final_fare(km, hour):
     fare = day_fare(km)
