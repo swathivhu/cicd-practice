@@ -1,0 +1,24 @@
+name: Fare Meter Check 🛺
+
+on:                         # TRIGGERS (Lesson 3)
+  push:                     # new code saved
+  pull_request:             # someone asks to merge
+  workflow_dispatch:        # manual "Run" button
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # robot's computer (fresh every time)
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test tool
+        run: pip install pytest
+
+      - name: Run the checklist
+        run: pytest -v
