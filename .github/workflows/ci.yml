@@ -1,9 +1,10 @@
 name: Fare Meter Check 🛺
 
-on:                         # TRIGGERS (Lesson 3)
-  push:                     # new code saved
-  pull_request:             # someone asks to merge
-  workflow_dispatch:        # manual "Run" button
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
